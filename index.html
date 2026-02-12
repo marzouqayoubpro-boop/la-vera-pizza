@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Vera Pizza - Restaurant italien authentique à Paris. Pizzas napolitaines cuites au feu de bois, ingrédients frais importés d'Italie. Réservez votre table au cœur des Champs-Élysées.">
+    <meta name="keywords" content="pizza napolitaine, restaurant italien Paris, four à bois, Champs-Élysées, La Vera Pizza">
+    <meta name="author" content="La Vera Pizza">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1a1a1a">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="La Vera Pizza - Restaurant Italien Authentique à Paris">
+    <meta property="og:description" content="L'authentique pizza napolitaine au cœur de Paris. Four à bois, ingrédients DOP, savoir-faire napolitain depuis 3 générations.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://www.laverapizza.fr">
+    <meta property="og:image" content="https://www.laverapizza.fr/assets/images/hero/hero-bg.jpg">
+    <meta property="og:locale" content="fr_FR">
+
+    <title>La Vera Pizza - Restaurant Italien Authentique à Paris</title>
+
+    <!-- Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "La Vera Pizza",
+        "image": "https://www.laverapizza.fr/assets/images/hero/hero-bg.jpg",
+        "url": "https://www.laverapizza.fr",
+        "telephone": "+33142567890",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "42 Avenue des Champs-Élysées",
+            "addressLocality": "Paris",
+            "postalCode": "75008",
+            "addressCountry": "FR"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 48.8698,
+            "longitude": 2.3075
+        },
+        "openingHoursSpecification": [
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Tuesday","opens": "12:00","closes": "14:30"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Tuesday","opens": "19:00","closes": "23:00"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Wednesday","opens": "12:00","closes": "14:30"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Wednesday","opens": "19:00","closes": "23:00"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Thursday","opens": "12:00","closes": "14:30"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Thursday","opens": "19:00","closes": "23:00"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Friday","opens": "12:00","closes": "14:30"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Friday","opens": "19:00","closes": "23:30"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Saturday","opens": "12:00","closes": "23:30"},
+            {"@type": "OpeningHoursSpecification","dayOfWeek": "Sunday","opens": "12:00","closes": "22:00"}
+        ],
+        "servesCuisine": "Italian",
+        "priceRange": "€€-€€€",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "347"
+        }
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <!-- Loader -->
+    <div class="loader" id="loader" aria-hidden="true">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header" role="banner">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="index.html" class="logo" aria-label="La Vera Pizza - Accueil">
+                <span class="logo-main">LA VERA PIZZA</span>
+                <span class="logo-sub">NAPOLI • PARIS</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active">Accueil</a></li>
+                    <li><a href="pages/about.html" class="nav-link">À Propos</a></li>
+                    <li><a href="pages/menu.html" class="nav-link">Notre Carte</a></li>
+                    <li><a href="pages/reservation.html" class="nav-link">Réservation</a></li>
+                    <li><a href="pages/gallery.html" class="nav-link">Galerie</a></li>
+                    <li><a href="pages/contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Actions -->
+            <div class="nav-actions">
+                <button class="cart-icon" id="cart-toggle" aria-label="Ouvrir le panier">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="cart-count hidden" id="cart-count">0</span>
+                </button>
+                <button class="btn btn-primary btn-reserve-header" onclick="window.location.href='pages/reservation.html'">Réserver</button>
+                <!-- Burger -->
+                <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
+        <a href="index.html" class="nav-link active">Accueil</a>
+        <a href="pages/about.html" class="nav-link">À Propos</a>
+        <a href="pages/menu.html" class="nav-link">Notre Carte</a>
+        <a href="pages/reservation.html" class="nav-link">Réservation</a>
+        <a href="pages/gallery.html" class="nav-link">Galerie</a>
+        <a href="pages/contact.html" class="nav-link">Contact</a>
+        <a href="pages/reservation.html" class="btn btn-primary" style="margin-top:1rem;">Réserver une table</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-label="Bienvenue">
+            <div class="hero-bg" role="img" aria-label="Intérieur du restaurant La Vera Pizza"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <span class="hero-badge reveal" data-reveal="fade-up">★ Depuis 1985 à Naples ★</span>
+                <h1 class="hero-title reveal" data-reveal="fade-up">L'Art de la <span>Pizza Napolitaine</span></h1>
+                <p class="hero-subtitle reveal" data-reveal="fade-up">Des ingrédients d'exception, un four à bois ancestral et un savoir-faire transmis depuis trois générations au cœur de Paris.</p>
+                <div class="hero-buttons reveal" data-reveal="fade-up">
+                    <a href="pages/menu.html" class="btn btn-primary">Découvrir la Carte</a>
+                    <a href="pages/reservation.html" class="btn btn-outline">Réserver une Table</a>
+                </div>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true">
+                <span>DÉCOUVRIR</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- Notre Histoire -->
+        <section class="about-section" id="histoire" aria-labelledby="histoire-title">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image reveal" data-reveal="fade-right">
+                        <div class="about-image-wrapper">
+                            <img src="assets/images/team/giovanni.jpg" alt="Giovanni Rossi, maître pizzaïolo, préparant une pizza devant le four à bois" loading="lazy" width="600" height="500">
+                        </div>
+                    </div>
+                    <div class="about-content reveal" data-reveal="fade-left">
+                        <span class="section-badge">NOTRE HISTOIRE</span>
+                        <h2 id="histoire-title">L'Art de la Pizza Napolitaine</h2>
+                        <div class="section-divider" style="margin:0 0 var(--spacing-md)"></div>
+                        <p>Depuis trois générations, la famille Rossi perpétue l'art ancestral de la pizza napolitaine. Tout a commencé dans les ruelles de Naples, où notre grand-père a appris les secrets d'une pâte parfaite.</p>
+                        <p>Chaque pizza est une œuvre, façonnée à la main avec des ingrédients sélectionnés auprès de nos producteurs italiens. Notre four à bois, importé directement de Naples, cuit chaque création à plus de 400°C.</p>
+                        <div class="about-signature">
+                            <span class="signature-name">Giovanni Rossi</span>
+                            <span class="signature-role">Fondateur & Maître Pizzaïolo</span>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="30">0</span>
+                                <span class="stat-label">Années d'expérience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="15">0</span>
+                                <span class="stat-label">Recettes uniques</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="50000">0</span>
+                                <span class="stat-label">Clients satisfaits</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- La Carte (Aperçu) -->
+        <section class="menu-section" id="carte" aria-labelledby="carte-title">
+            <div class="container">
+                <div class="section-header reveal" data-reveal="fade-up">
+                    <span class="section-badge">NOTRE CARTE</span>
+                    <h2 id="carte-title">Les Créations du Chef</h2>
+                    <div class="section-divider"></div>
+                    <p class="section-description">Découvrez nos pizzas artisanales, préparées avec des ingrédients frais importés d'Italie et cuites dans notre four à bois napolitain.</p>
+                </div>
+
+                <!-- Filters -->
+                <div class="menu-filters reveal" data-reveal="fade-up" role="group" aria-label="Filtrer les pizzas">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">Toutes</button>
+                    <button class="filter-btn" data-filter="classiques" aria-pressed="false">Classiques</button>
+                    <button class="filter-btn" data-filter="speciales" aria-pressed="false">Spéciales</button>
+                    <button class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+                </div>
+
+                <!-- Menu Grid - populated by JS -->
+                <div class="menu-grid" id="menu-grid" aria-live="polite">
+                    <!-- Cards injected by menu.js -->
+                </div>
+
+                <div class="text-center reveal" data-reveal="fade-up" style="margin-top:var(--spacing-lg)">
+                    <a href="pages/menu.html" class="btn btn-gold-outline">Voir la Carte Complète</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section" id="avis" aria-labelledby="avis-title">
+            <div class="container">
+                <div class="section-header reveal" data-reveal="fade-up">
+                    <span class="section-badge">TÉMOIGNAGES</span>
+                    <h2 id="avis-title">Ce Que Disent Nos Clients</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <div class="testimonials-grid" id="testimonials-grid">
+                    <!-- Populated by JS from data.json -->
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Reservation -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="cta-bg" role="img" aria-label="Ambiance du restaurant"></div>
+            <div class="container">
+                <div class="cta-content reveal" data-reveal="fade-up">
+                    <span class="section-badge">RÉSERVATION</span>
+                    <h2 id="cta-title" class="cta-title">Réservez Votre Table</h2>
+                    <p class="cta-text">Pour une expérience gastronomique inoubliable, réservez votre table dès maintenant. Nous vous accueillons du mardi au dimanche.</p>
+                    <a href="tel:+33142567890" class="cta-phone" aria-label="Appeler le restaurant">+33 1 42 56 78 90</a>
+                    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+                        <a href="pages/reservation.html" class="btn btn-primary">Réserver en Ligne</a>
+                        <a href="pages/contact.html" class="btn btn-gold-outline">Nous Contacter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <a href="index.html" class="logo" aria-label="La Vera Pizza - Accueil">
+                        <span class="logo-main">LA VERA PIZZA</span>
+                        <span class="logo-sub">NAPOLI • PARIS</span>
+                    </a>
+                    <p>L'authentique pizza napolitaine au cœur de Paris. Saveurs d'Italie, passion artisanale et ingrédients d'exception depuis 1985.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/laverapizza" class="social-link" aria-label="Suivez-nous sur Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="https://facebook.com/laverapizza" class="social-link" aria-label="Suivez-nous sur Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="https://tripadvisor.com/laverapizza" class="social-link" aria-label="Voir nos avis sur TripAdvisor" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.27 5.82 22 7 14.14l-5-4.87 6.91-1.01z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Navigation -->
+                <div class="footer-nav-section">
+                    <h3 class="footer-title">Navigation</h3>
+                    <div class="footer-links">
+                        <a href="index.html">Accueil</a>
+                        <a href="pages/about.html">À Propos</a>
+                        <a href="pages/menu.html">Notre Carte</a>
+                        <a href="pages/reservation.html">Réservation</a>
+                        <a href="pages/gallery.html">Galerie</a>
+                        <a href="pages/contact.html">Contact</a>
+                    </div>
+                </div>
+
+                <!-- Horaires -->
+                <div class="footer-hours-section">
+                    <h3 class="footer-title">Horaires</h3>
+                    <div class="footer-hours">
+                        <p><span>Lundi</span><span style="color:var(--error)">Fermé</span></p>
+                        <p><span>Mar - Jeu</span><span>12h-14h30 / 19h-23h</span></p>
+                        <p><span>Vendredi</span><span>12h-14h30 / 19h-23h30</span></p>
+                        <p><span>Samedi</span><span>12h-23h30</span></p>
+                        <p><span>Dimanche</span><span>12h-22h</span></p>
+                    </div>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-contact-section">
+                    <h3 class="footer-title">Contact</h3>
+                    <div class="footer-contact">
+                        <p>📍 42 Avenue des Champs-Élysées, 75008 Paris</p>
+                        <p>📞 <a href="tel:+33142567890">+33 1 42 56 78 90</a></p>
+                        <p>✉️ <a href="mailto:contact@laverapizza.fr">contact@laverapizza.fr</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 La Vera Pizza. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="pages/mentions.html">Mentions Légales</a>
+                    <a href="pages/privacy.html">Politique de Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+    <aside class="cart-sidebar" id="cart-sidebar" aria-label="Panier" role="dialog">
+        <div class="cart-header">
+            <h2 class="cart-title">Votre Panier</h2>
+            <button class="cart-close" id="cart-close" aria-label="Fermer le panier">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty" id="cart-empty">
+                <p>Votre panier est vide</p>
+                <small>Ajoutez des pizzas depuis notre carte</small>
+            </div>
+        </div>
+        <div class="cart-footer" id="cart-footer" style="display:none;">
+            <div class="cart-total">
+                <span class="cart-total-label">Total</span>
+                <span class="cart-total-price" id="cart-total">0,00 €</span>
+            </div>
+            <button class="btn btn-primary" style="width:100%" id="cart-checkout">Commander</button>
+            <button class="btn btn-gold-outline" style="width:100%;margin-top:0.5rem;font-size:0.75rem;padding:0.5rem" id="cart-clear">Vider le panier</button>
+        </div>
+    </aside>
+
+    <!-- Order Confirmation Modal -->
+    <div class="modal-overlay" id="order-modal" aria-hidden="true" role="dialog" aria-labelledby="order-modal-title">
+        <div class="modal-content">
+            <div class="modal-icon">🎉</div>
+            <h3 id="order-modal-title">Commande Confirmée !</h3>
+            <p class="modal-text">Merci pour votre commande ! Notre équipe la prépare avec soin. Vous recevrez une confirmation par email.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('order-modal').classList.remove('visible');document.getElementById('order-modal').setAttribute('aria-hidden','true');">Parfait !</button>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookie-banner" role="alert">
+        <div class="container" style="display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap;">
+            <p style="flex:1;min-width:250px;font-size:0.85rem;color:var(--text-gray);margin:0;">
+                Nous utilisons des cookies pour améliorer votre expérience. En continuant, vous acceptez notre <a href="pages/privacy.html">politique de confidentialité</a>.
+            </p>
+            <div style="display:flex;gap:0.75rem;">
+                <button class="btn btn-primary" style="padding:0.5rem 1.5rem;font-size:0.75rem;" id="cookie-accept">Accepter</button>
+                <button class="btn btn-gold-outline" style="padding:0.5rem 1.5rem;font-size:0.75rem;" id="cookie-decline">Refuser</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/menu.js"></script>
+    <script src="assets/js/cart.js"></script>
+</body>
+</html>

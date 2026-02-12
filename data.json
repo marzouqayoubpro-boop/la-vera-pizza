@@ -1,0 +1,211 @@
+{
+  "restaurant": {
+    "name": "La Vera Pizza",
+    "tagline": "Restaurant Italien Authentique",
+    "address": "42 Avenue des Champs-Élysées",
+    "city": "75008 Paris, France",
+    "phone": "+33 1 23 45 67 89",
+    "email": "contact@laverapizza.fr",
+    "coordinates": {
+      "lat": 48.8698,
+      "lng": 2.3075
+    }
+  },
+  "hours": {
+    "monday": "Fermé",
+    "tuesday": "19h00 - 23h30",
+    "wednesday": "19h00 - 23h30",
+    "thursday": "19h00 - 23h30",
+    "friday": "19h00 - 00h00",
+    "saturday": "12h00 - 14h30, 19h00 - 00h00",
+    "sunday": "12h00 - 14h30, 19h00 - 22h30"
+  },
+  "menu": {
+    "classiques": [
+      {
+        "id": 1,
+        "name": "Margherita",
+        "description": "Sauce tomate San Marzano, Mozzarella di Bufala DOP, basilic frais, huile d'olive extra vierge",
+        "price": 18,
+        "image": "margherita.jpg",
+        "allergens": ["gluten", "lactose"],
+        "vegetarian": true,
+        "popular": true
+      },
+      {
+        "id": 2,
+        "name": "Napolitana",
+        "description": "Tomate, anchois de Cetara, câpres de Pantelleria, olives Taggiasca, origan",
+        "price": 22,
+        "image": "napolitana.jpg",
+        "allergens": ["gluten", "lactose", "poisson"],
+        "vegetarian": false,
+        "popular": false
+      },
+      {
+        "id": 3,
+        "name": "Quattro Formaggi",
+        "description": "Mozzarella, Gorgonzola DOP, Parmigiano Reggiano 36 mois, Taleggio",
+        "price": 24,
+        "image": "quattro-formaggi.jpg",
+        "allergens": ["gluten", "lactose"],
+        "vegetarian": true,
+        "popular": true
+      },
+      {
+        "id": 4,
+        "name": "Regina",
+        "description": "Tomate, mozzarella, jambon blanc italien, champignons de Paris frais",
+        "price": 20,
+        "image": "regina.jpg",
+        "allergens": ["gluten", "lactose"],
+        "vegetarian": false,
+        "popular": false
+      },
+      {
+        "id": 5,
+        "name": "Calzone",
+        "description": "Pizza pliée, ricotta, mozzarella, jambon, champignons, sauce tomate",
+        "price": 22,
+        "image": "calzone.jpg",
+        "allergens": ["gluten", "lactose", "oeuf"],
+        "vegetarian": false,
+        "popular": false
+      }
+    ],
+    "speciales": [
+      {
+        "id": 6,
+        "name": "Tartufo Nero",
+        "description": "Crème de truffe noire, Burrata crémeuse, champignons Porcini, copeaux de truffe fraîche",
+        "price": 38,
+        "image": "tartufo.jpg",
+        "allergens": ["gluten", "lactose"],
+        "vegetarian": true,
+        "popular": true
+      },
+      {
+        "id": 7,
+        "name": "Prosciutto e Rucola",
+        "description": "Mozzarella, Prosciutto di Parma 24 mois, roquette sauvage, copeaux de Grana Padano",
+        "price": 28,
+        "image": "prosciutto.jpg",
+        "allergens": ["gluten", "lactose"],
+        "vegetarian": false,
+        "popular": true
+      },
+      {
+        "id": 8,
+        "name": "Frutti di Mare",
+        "description": "Crevettes, moules, calamars, palourdes, ail confit, persil, zeste de citron",
+        "price": 32,
+        "image": "frutti-di-mare.jpg",
+        "allergens": ["gluten", "crustacés", "mollusques"],
+        "vegetarian": false,
+        "popular": false
+      },
+      {
+        "id": 9,
+        "name": "Diavola",
+        "description": "Tomate, mozzarella, salami calabrese piquant, piments rouges, huile pimentée",
+        "price": 24,
+        "image": "diavola.jpg",
+        "allergens": ["gluten", "lactose"],
+        "vegetarian": false,
+        "popular": true
+      },
+      {
+        "id": 10,
+        "name": "Burrata e Pesto",
+        "description": "Burrata crémeuse, pesto genovese maison, tomates cerises, pignons de pin",
+        "price": 26,
+        "image": "burrata-pesto.jpg",
+        "allergens": ["gluten", "lactose", "fruits à coque"],
+        "vegetarian": true,
+        "popular": false
+      }
+    ],
+    "desserts": [
+      {
+        "id": 11,
+        "name": "Nutella e Fragole",
+        "description": "Pâte sucrée, Nutella fondant, fraises fraîches, sucre glace, menthe",
+        "price": 14,
+        "image": "nutella.jpg",
+        "allergens": ["gluten", "lactose", "fruits à coque"],
+        "vegetarian": true,
+        "popular": true
+      },
+      {
+        "id": 12,
+        "name": "Tiramisu Pizza",
+        "description": "Crème mascarpone onctueuse, café expresso, cacao amer, biscuits Savoiardi",
+        "price": 16,
+        "image": "tiramisu.jpg",
+        "allergens": ["gluten", "lactose", "oeuf"],
+        "vegetarian": true,
+        "popular": true
+      },
+      {
+        "id": 13,
+        "name": "Calzone Dolce",
+        "description": "Ricotta sucrée, pépites de chocolat, zeste d'orange, cannelle",
+        "price": 12,
+        "image": "calzone-dolce.jpg",
+        "allergens": ["gluten", "lactose", "oeuf"],
+        "vegetarian": true,
+        "popular": false
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Marie Dupont",
+      "rating": 5,
+      "text": "La meilleure pizza que j'ai mangée à Paris ! L'ambiance est magique et le service impeccable. La Tartufo Nero est une pure merveille.",
+      "date": "2024-01-15"
+    },
+    {
+      "id": 2,
+      "name": "Jean-Pierre Martin",
+      "rating": 5,
+      "text": "Un voyage en Italie sans quitter Paris. Giovanni et son équipe sont des artistes. Je recommande vivement la Quattro Formaggi.",
+      "date": "2024-02-20"
+    },
+    {
+      "id": 3,
+      "name": "Sophie Laurent",
+      "rating": 5,
+      "text": "Cadre élégant, pizzas authentiques et équipe chaleureuse. Notre adresse préférée pour les grandes occasions.",
+      "date": "2024-03-10"
+    },
+    {
+      "id": 4,
+      "name": "Thomas Bernard",
+      "rating": 5,
+      "text": "Le four à bois fait toute la différence. On sent le savoir-faire napolitain dans chaque bouchée. Exceptionnel !",
+      "date": "2024-03-25"
+    }
+  ],
+  "team": [
+    {
+      "name": "Giovanni Rossi",
+      "role": "Fondateur & Maître Pizzaïolo",
+      "bio": "Formé à Naples auprès des plus grands, Giovanni perpétue l'art de la pizza napolitaine depuis 30 ans.",
+      "image": "giovanni.jpg"
+    },
+    {
+      "name": "Marco Rossi",
+      "role": "Chef Pizzaïolo",
+      "bio": "Fils de Giovanni, Marco apporte sa touche moderne tout en respectant les traditions familiales.",
+      "image": "marco.jpg"
+    },
+    {
+      "name": "Elena Bianchi",
+      "role": "Responsable de Salle",
+      "bio": "Elena veille à ce que chaque client vive une expérience inoubliable dans notre établissement.",
+      "image": "elena.jpg"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+🍕 DÉMARRAGE RAPIDE - BELLA NAPOLI
+=====================================
+
+ÉTAPE 1 : Ajoutez votre pizza PNG
+----------------------------------
+1. Prenez votre image de pizza (PNG avec fond transparent)
+2. Renommez-la en : pizza-hero.png
+3. Placez-la dans le dossier : images/
+
+ÉTAPE 2 : Ouvrez le site
+-------------------------
+Double-cliquez sur : index.html
+
+Le site s'ouvrira dans votre navigateur !
+
+ÉTAPE 3 (optionnel) : Ajoutez plus d'images
+--------------------------------------------
+Pour un site complet, ajoutez dans images/ :
+- chef.jpg (photo du restaurant)
+- margherita.jpg, regina.jpg, etc. (photos des pizzas)
+
+PERSONNALISATION :
+==================
+
+Pour changer les textes :
+→ Ouvrez index.html avec un éditeur de texte
+
+Pour changer les couleurs :
+→ Ouvrez css/style.css, modifiez les variables ligne 6-11
+
+PROBLÈME ?
+==========
+Si la pizza ne s'affiche pas, vérifiez :
+1. Le fichier s'appelle bien "pizza-hero.png" (attention aux majuscules)
+2. Il est bien dans le dossier "images/"
+3. Le chemin est : images/pizza-hero.png
+
+ASTUCE :
+========
+Faites un triple-clic sur "Bella Napoli" en haut du site
+pour voir un easter egg ! 🎉
