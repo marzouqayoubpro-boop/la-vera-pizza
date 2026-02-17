@@ -1,0 +1,211 @@
+/* ===================================
+   LA VERA PIZZA - RESPONSIVE STYLES
+   =================================== */
+
+/* ===================================
+   TABLET (768px+)
+   =================================== */
+@media (min-width: 768px) {
+    /* Navigation */
+    .nav-desktop {
+        display: block;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .btn-reserve-header {
+        display: inline-flex;
+    }
+
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: var(--spacing-sm);
+    }
+
+    /* About Grid */
+    .about-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Testimonials Grid */
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Footer Grid */
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Form Row */
+    .form-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===================================
+   DESKTOP (1024px+)
+   =================================== */
+@media (min-width: 1024px) {
+    /* Menu Grid */
+    .menu-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Footer Grid */
+    .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Contact Info */
+    .contact-info-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ===================================
+   LARGE DESKTOP (1200px+)
+   =================================== */
+@media (min-width: 1200px) {
+    .menu-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* ===================================
+   MOBILE SMALL (<480px)
+   =================================== */
+@media (max-width: 479px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .cta-phone {
+        font-size: 1.5rem;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-legal {
+        flex-direction: column;
+        gap: var(--spacing-xs);
+    }
+}
+
+/* ===================================
+   MOBILE (<768px)
+   =================================== */
+@media (max-width: 767px) {
+    .nav-desktop {
+        display: none;
+    }
+
+    .btn-reserve-header {
+        display: none;
+    }
+
+    .nav-actions {
+        display: flex;
+        align-items: center;
+        gap: var(--spacing-xs);
+    }
+
+    section {
+        padding: var(--spacing-xl) 0;
+    }
+
+    .container {
+        padding: 0 var(--spacing-sm);
+    }
+
+    /* Page hero for subpages */
+    .page-hero {
+        padding: 8rem 0 3rem;
+    }
+
+    .page-hero h1 {
+        font-size: 2rem;
+    }
+
+    /* Reservation form */
+    .reservation-form {
+        padding: var(--spacing-md);
+    }
+}
+
+/* ===================================
+   COOKIE BANNER RESPONSIVE
+   =================================== */
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--bg-secondary);
+    border-top: 1px solid rgba(212, 175, 55, 0.2);
+    padding: var(--spacing-sm) 0;
+    z-index: var(--z-modal);
+}
+
+@media (max-width: 600px) {
+    .cookie-banner .container {
+        flex-direction: column;
+        text-align: center;
+    }
+}

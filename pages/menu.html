@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Vera Pizza - Découvrez notre carte : pizzas napolitaines classiques, créations spéciales du chef et desserts italiens. Ingrédients frais importés d'Italie.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1a1a1a">
+    <title>Notre Carte - La Vera Pizza</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="../assets/css/animations.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+    <div class="loader" id="loader" aria-hidden="true">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header scrolled" id="header" role="banner">
+        <div class="container header-container">
+            <a href="../index.html" class="logo" aria-label="La Vera Pizza - Accueil">
+                <span class="logo-main">LA VERA PIZZA</span>
+                <span class="logo-sub">NAPOLI • PARIS</span>
+            </a>
+            <nav class="nav-desktop" aria-label="Navigation principale">
+                <ul class="nav-links">
+                    <li><a href="../index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="about.html" class="nav-link">À Propos</a></li>
+                    <li><a href="menu.html" class="nav-link active">Notre Carte</a></li>
+                    <li><a href="reservation.html" class="nav-link">Réservation</a></li>
+                    <li><a href="gallery.html" class="nav-link">Galerie</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <button class="cart-icon" id="cart-toggle" aria-label="Ouvrir le panier">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="cart-count hidden" id="cart-count">0</span>
+                </button>
+                <button class="btn btn-primary btn-reserve-header" onclick="window.location.href='reservation.html'">Réserver</button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
+        <a href="../index.html" class="nav-link">Accueil</a>
+        <a href="about.html" class="nav-link">À Propos</a>
+        <a href="menu.html" class="nav-link active">Notre Carte</a>
+        <a href="reservation.html" class="nav-link">Réservation</a>
+        <a href="gallery.html" class="nav-link">Galerie</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <main id="main-content">
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <span class="section-badge">NOTRE CARTE</span>
+                <h1>Les Créations du Chef</h1>
+                <div class="section-divider" style="margin-top:var(--spacing-sm)"></div>
+                <p class="section-description">Chaque pizza est une œuvre d'art, façonnée à la main avec des ingrédients sélectionnés auprès de nos producteurs italiens et cuite dans notre four à bois napolitain.</p>
+            </div>
+        </section>
+
+        <!-- Menu Section -->
+        <section class="menu-section" aria-labelledby="menu-full-title">
+            <div class="container">
+                <!-- Filters -->
+                <div class="menu-filters reveal" data-reveal="fade-up" role="group" aria-label="Filtrer les pizzas">
+                    <button class="filter-btn active" data-filter="all" aria-pressed="true">Toutes</button>
+                    <button class="filter-btn" data-filter="classiques" aria-pressed="false">Classiques</button>
+                    <button class="filter-btn" data-filter="speciales" aria-pressed="false">Spéciales du Chef</button>
+                    <button class="filter-btn" data-filter="desserts" aria-pressed="false">Desserts</button>
+                </div>
+
+                <!-- Menu Grid -->
+                <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+
+                <!-- Info -->
+                <div class="text-center reveal" data-reveal="fade-up" style="margin-top:var(--spacing-xl)">
+                    <p style="color:var(--text-muted);font-size:0.85rem;">Tous nos plats peuvent contenir des traces d'allergènes. N'hésitez pas à nous signaler vos allergies.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" aria-labelledby="cta-menu-title">
+            <div class="cta-bg" role="img" aria-label="Ambiance du restaurant"></div>
+            <div class="container">
+                <div class="cta-content reveal" data-reveal="fade-up">
+                    <span class="section-badge">RÉSERVATION</span>
+                    <h2 id="cta-menu-title" class="cta-title">Envie de Goûter ?</h2>
+                    <p class="cta-text">Réservez votre table et venez savourer nos créations dans un cadre unique.</p>
+                    <a href="reservation.html" class="btn btn-primary">Réserver une Table</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="../index.html" class="logo"><span class="logo-main">LA VERA PIZZA</span><span class="logo-sub">NAPOLI • PARIS</span></a>
+                    <p>L'authentique pizza napolitaine au cœur de Paris.</p>
+                </div>
+                <div class="footer-nav-section">
+                    <h3 class="footer-title">Navigation</h3>
+                    <div class="footer-links">
+                        <a href="../index.html">Accueil</a>
+                        <a href="about.html">À Propos</a>
+                        <a href="menu.html">Notre Carte</a>
+                        <a href="reservation.html">Réservation</a>
+                        <a href="gallery.html">Galerie</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-hours-section">
+                    <h3 class="footer-title">Horaires</h3>
+                    <div class="footer-hours">
+                        <p><span>Lundi</span><span style="color:var(--error)">Fermé</span></p>
+                        <p><span>Mar - Jeu</span><span>12h-14h30 / 19h-23h</span></p>
+                        <p><span>Vendredi</span><span>12h-14h30 / 19h-23h30</span></p>
+                        <p><span>Samedi</span><span>12h-23h30</span></p>
+                        <p><span>Dimanche</span><span>12h-22h</span></p>
+                    </div>
+                </div>
+                <div class="footer-contact-section">
+                    <h3 class="footer-title">Contact</h3>
+                    <div class="footer-contact">
+                        <p>42 Avenue des Champs-Élysées, 75008 Paris</p>
+                        <p><a href="tel:+33142567890">+33 1 42 56 78 90</a></p>
+                        <p><a href="mailto:contact@laverapizza.fr">contact@laverapizza.fr</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 La Vera Pizza. Tous droits réservés.</p>
+                <div class="footer-legal">
+                    <a href="mentions.html">Mentions Légales</a>
+                    <a href="privacy.html">Politique de Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+    <aside class="cart-sidebar" id="cart-sidebar" aria-label="Panier" role="dialog">
+        <div class="cart-header">
+            <h2 class="cart-title">Votre Panier</h2>
+            <button class="cart-close" id="cart-close" aria-label="Fermer le panier">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="cart-empty" id="cart-empty"><p>Votre panier est vide</p><small>Ajoutez des pizzas depuis notre carte</small></div>
+        </div>
+        <div class="cart-footer" id="cart-footer" style="display:none;">
+            <div class="cart-total"><span class="cart-total-label">Total</span><span class="cart-total-price" id="cart-total">0,00 €</span></div>
+            <button class="btn btn-primary" style="width:100%" id="cart-checkout">Commander</button>
+            <button class="btn btn-gold-outline" style="width:100%;margin-top:0.5rem;font-size:0.75rem;padding:0.5rem" id="cart-clear">Vider le panier</button>
+        </div>
+    </aside>
+
+    <div class="modal-overlay" id="order-modal" aria-hidden="true" role="dialog">
+        <div class="modal-content">
+            <div class="modal-icon">🎉</div>
+            <h3>Commande Confirmée !</h3>
+            <p class="modal-text">Merci pour votre commande ! Notre équipe la prépare avec soin.</p>
+            <button class="btn btn-primary" onclick="document.getElementById('order-modal').classList.remove('visible');document.getElementById('order-modal').setAttribute('aria-hidden','true');">Parfait !</button>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/menu.js"></script>
+    <script src="../assets/js/cart.js"></script>
+</body>
+</html>

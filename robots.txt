@@ -1,0 +1,12 @@
+# Robots.txt for La Vera Pizza
+# https://www.laverapizza.fr
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.laverapizza.fr/sitemap.xml
+
+# Disallow admin/private areas
+Disallow: /assets/js/
+Disallow: /*.json$
